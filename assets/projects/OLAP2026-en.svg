@@ -21,7 +21,7 @@
   <rect width="500" height="214" rx="14" fill="url(#p-scan)" />
   <rect x="0.5" y="0.5" width="499" height="213" rx="14" stroke="#21262d" />
   <text x="28" y="38" class="owner">kevennlaranjeira /</text>
-  <text x="472" y="38" class="updated" text-anchor="end">updated 01/12/2026</text>
+  <text x="472" y="38" class="updated" text-anchor="end">updated 02/12/2026</text>
   <text x="28" y="68" class="name">OLAP2026</text>
   <text x="28" y="104" class="desc">Data warehouse built on open data from São</text>
   <text x="28" y="124" class="desc">Paulo&#x27;s municipal schools: Python and DuckDB</text>

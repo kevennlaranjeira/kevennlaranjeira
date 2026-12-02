@@ -36,14 +36,14 @@
     <text x="22" y="12" class="lang">Python</text>
     <rect x="150" y="2" width="310" height="10" rx="5" fill="#1c232d" />
     <rect x="150" y="2" width="241" height="10" rx="5" fill="#3572A5"><animate attributeName="width" values="0;0;241" keyTimes="0;0.182;1" dur="1.10s" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1" /></rect>
-    <text x="530" y="12" class="percent" text-anchor="end">77.8%</text>
-    <text x="548" y="12" class="muted">329,5 KB</text>
+    <text x="530" y="12" class="percent" text-anchor="end">77.9%</text>
+    <text x="548" y="12" class="muted">332,0 KB</text>
   </g>
   <g transform="translate(40 153)">
     <circle cx="6" cy="7" r="5" fill="#b07219" />
     <text x="22" y="12" class="lang">Java</text>
     <rect x="150" y="2" width="310" height="10" rx="5" fill="#1c232d" />
-    <rect x="150" y="2" width="30" height="10" rx="5" fill="#b07219"><animate attributeName="width" values="0;0;30" keyTimes="0;0.237;1" dur="1.18s" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1" /></rect>
+    <rect x="150" y="2" width="29" height="10" rx="5" fill="#b07219"><animate attributeName="width" values="0;0;29" keyTimes="0;0.237;1" dur="1.18s" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1" /></rect>
     <text x="530" y="12" class="percent" text-anchor="end">9.5%</text>
     <text x="548" y="12" class="muted">40,3 KB</text>
   </g>
@@ -103,6 +103,6 @@
   <text x="680" y="240" class="metric-label">repo mais recente</text>
   <text x="680" y="264" class="metric-value">OLAP2026</text>
   <text x="680" y="298" class="metric-label">atualizado em</text>
-  <text x="680" y="322" class="metric-value">01/12/2026</text>
+  <text x="680" y="322" class="metric-value">02/12/2026</text>
   <text x="40" y="372" class="footer">// uma GitHub Action refaz este card de hora em hora</text>
 </svg>
